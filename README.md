@@ -64,6 +64,7 @@ You can also find an updated list of machine translation frameworks, libraries, 
 - [KantanAI](https://www.kantanai.io/) - A SaaS-based Machine Translation platform.
 - [Lingua Custodia](https://www.linguacustodia.finance/) - A machine translation company specializes in finance.
 - [NitroTranslate](https://nitrotranslate.com) - Professional human translation via API (not machine); AI agents can order and pay autonomously via the Machine Payments Protocol (MPP).
+- [Roomlingo](https://roomlingo.app) - Live speech translation for rooms: a speaker talks and listeners scan a QR code to read or hear them in 55 languages on their own phone.
 - [SYSTRAN](http://www.systransoft.com/) - One of the oldest machine translation companies.
 - [SDL Machine Translation](https://www.sdl.com/software-and-services/translation-software/machine-translation/) - Neural and statistical based machine translation services.
 - [Unbabel](https://unbabel.com/) - A company that provides AI-powered, human-refined translation for customer support.
