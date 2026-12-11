@@ -139,6 +139,7 @@ You can also find an updated list of machine translation frameworks, libraries, 
 - [OpusFilter](https://github.com/Helsinki-NLP/OpusFilter) - A tool for filtering and combining parallel corpora.
 - [SMT Corpus Tools](https://smt-corpus-tools.readthedocs.io) - A tool set to process corpus files for machine translation.
 - [ai-i18n](https://github.com/i18n-actions/ai-i18n) - GitHub Action that automatically translates i18n files (XLIFF, JSON) using LLM providers (Anthropic, OpenAI, Ollama) with glossary support and change detection.
+- [Locale Proof](https://github.com/vova12345678910/locale-proof-game-string-check) - Check machine-translated JSON catalogs for missing keys and altered printf or brace placeholders before a game build.
 
 ## Tutorials and Blogs 🎒
 - [Build Your Own ‘Google Translate’-Quality Machine Translation System](https://medium.com/@ageitgey/build-your-own-google-translate-quality-machine-translation-system-d7dc274bd476) - A blog post that explains how to built a NMT.
