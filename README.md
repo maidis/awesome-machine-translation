@@ -139,6 +139,7 @@ You can also find an updated list of machine translation frameworks, libraries, 
 - [OpusFilter](https://github.com/Helsinki-NLP/OpusFilter) - A tool for filtering and combining parallel corpora.
 - [SMT Corpus Tools](https://smt-corpus-tools.readthedocs.io) - A tool set to process corpus files for machine translation.
 - [ai-i18n](https://github.com/i18n-actions/ai-i18n) - GitHub Action that automatically translates i18n files (XLIFF, JSON) using LLM providers (Anthropic, OpenAI, Ollama) with glossary support and change detection.
+- [korean-romanize](https://korean-romanize.pages.dev/home) - A free web API and MCP server that transliterates Korean Hangul text (addresses, place names, menus) into the official Revised Romanization of Korean; no account or API key.
 
 ## Tutorials and Blogs 🎒
 - [Build Your Own ‘Google Translate’-Quality Machine Translation System](https://medium.com/@ageitgey/build-your-own-google-translate-quality-machine-translation-system-d7dc274bd476) - A blog post that explains how to built a NMT.
