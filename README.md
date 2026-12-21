@@ -88,6 +88,7 @@ You can also find an updated list of machine translation frameworks, libraries, 
 
 ## Hardware 🎧
 - [ili](https://iamili.com) - An instant offline translation device for travelers.
+- [PTALK Yibobo 4G AI Pocket Translator](https://en.ptalkai.com/products/yibobo-4g-ai-translator) - A portable 4G AI voice translation device supporting real-time multilingual conversation across nine languages.
 
 ## Online MT Services 🌐
 - [Bing Microsoft Translator](https://www.bing.com/translator) - A service to translate texts or entire web pages into different languages.
