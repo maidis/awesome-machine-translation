@@ -97,6 +97,7 @@ You can also find an updated list of machine translation frameworks, libraries, 
 - [ModernMT](https://www.modernmt.eu/translate) - ModernMT online demo.
 - [MyDutchPal's Neural MT Gateway](http://www.nmtgateway.com/) - A free online neural machine translation system to translate short pieces of text.
 - [NiuTrans](https://niutrans.vip/) - A neural machine translation engine for 115 languages.
+- [OmniDoc](https://omnidoc.top/) - Layout-preserving AI document translation across 200+ languages (PDF, Word, PowerPoint, Excel, EPUB, LaTeX) with OCR, Markdown/JSON extraction, and free offline desktop editors.
 - [SYSTRAN Translate](https://translate.systran.net/translationTools/) - A demonstrator of SYSTRAN's MT engines.
 - [THUMT](http://101.6.5.207:3892/) - THUMT online demo.
 - [Ubiqus Online Text Translation](https://www.ubiqus.io/translator) - Free online translation for information purposes only in English, French, German, Spanish, Italian, Dutch. Up to 2,500 characters i.e. about 350 words.
