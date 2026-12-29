@@ -61,6 +61,7 @@ You can also find an updated list of machine translation frameworks, libraries, 
 
 ## Companies and Paid Services 💰
 - [Apertera](https://apertera.com/services/ai-translations/) - Adaptive AI translation built for legal, financial, and regulatory content. 
+- [AudioTranslator](https://audiotranslator.org/) - A web service that transcribes recordings and machine translates them line by line, with the original text beside the translation.
 - [KantanAI](https://www.kantanai.io/) - A SaaS-based Machine Translation platform.
 - [Lingua Custodia](https://www.linguacustodia.finance/) - A machine translation company specializes in finance.
 - [NitroTranslate](https://nitrotranslate.com) - Professional human translation via API (not machine); AI agents can order and pay autonomously via the Machine Payments Protocol (MPP).
